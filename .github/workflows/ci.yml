@@ -8,5 +8,5 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-      - run: node --check sketch.js
-      - run: node --test
+      - run: npm run check
+      - run: npm test
